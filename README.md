@@ -16,7 +16,7 @@
 - Linux como ambiente principal de desenvolvimento
 - Conhecimento em Python para automação, ferramentas e desenvolvimento Back-end
 - Interesse em arquitetura de computadores, sistemas operacionais e engenharia de sistemas
-- Estudante Técnico em Desenvolvimento de Sistemas
+- Técnico em Desenvolvimento de Sistemas
 
 ---
 
